@@ -1,0 +1,63 @@
+:root {
+    --bg-main: #0f172a;        /* Глубокий темно-синий */
+    --bg-sidebar: #1e293b;    /* Цвет боковой панели */
+    --accent: #38bdf8;        /* Голубой акцент */
+    --text-primary: #f8fafc;
+    --text-secondary: #94a3b8;
+    --bubble-me: #0369a1;     /* Мои сообщения */
+    --bubble-other: #334155;  /* Чужие сообщения */
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+    display: flex;
+    height: 100vh;
+}
+
+/* Список чатов */
+.sidebar {
+    width: 320px;
+    background: var(--bg-sidebar);
+    border-right: 1px solid #334155;
+}
+
+/* Окно сообщений */
+.chat-window {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.message {
+    max-width: 70%;
+    margin: 8px 16px;
+    padding: 12px;
+    border-radius: 12px;
+}
+
+.message.sent {
+    align-self: flex-end;
+    background: var(--bubble-me);
+}
+
+.message.received {
+    align-self: flex-start;
+    background: var(--bubble-other);
+}
+
+/* Поле ввода */
+.input-area {
+    padding: 20px;
+    background: var(--bg-sidebar);
+}
+
+input {
+    width: 100%;
+    background: #0f172a;
+    border: 1px solid #475569;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+}
